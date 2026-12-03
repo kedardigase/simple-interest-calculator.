@@ -21,8 +21,8 @@ Where:
 - Displays the calculated simple interest and total amount.
 
 ## Technologies Used
-- Python
-- Basic mathematical operations
+- Bash
+- `awk` for decimal arithmetic
 
 ## Example
 **Input:**
@@ -37,9 +37,10 @@ Where:
 ## How to Run
 1. Clone or download the repository.
 2. Open the project folder.
-3. Run the Python program.
+3. Run `bash simple-interest.sh`.
 4. Enter the principal amount, rate, and time.
-5. View the calculated simple interest.
+5. View the calculated simple interest and total amount.
 
 ## Conclusion
-The Simple Interest Calculator is a beginner-friendly project that helps users understand basic mathematical calculations and Python programming concepts.
+The Simple Interest Calculator is a beginner-friendly project that helps users
+understand basic mathematical calculations and Bash scripting.
